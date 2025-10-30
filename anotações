@@ -1,0 +1,66 @@
+# 💻 Módulo 10: Desenvolvimento e Ferramentas na AWS
+
+## 🎯 Objetivo
+Este módulo tem como objetivo **aprimorar as habilidades de desenvolvimento e automação utilizando ferramentas da AWS**, abordando desde o uso de SDKs e linha de comando até a automação de infraestrutura e implantação contínua de aplicações.
+
+O foco está em capacitar o participante a **criar, configurar e gerenciar recursos AWS de forma programática e automatizada**, utilizando as principais ferramentas de desenvolvimento e DevOps oferecidas pela plataforma.
+
+---
+
+## 🧩 Conteúdos Estudados
+
+### 🔹 **AWS SDKs e AWS CLI**
+- **AWS SDKs (Software Development Kits):** permitem que desenvolvedores interajam com os serviços da AWS diretamente a partir de linguagens de programação como Python (boto3), JavaScript, Java e outras.  
+- **AWS CLI (Command Line Interface):** ferramenta de linha de comando que possibilita **gerenciar recursos AWS via terminal**, automatizando tarefas e integrando scripts personalizados.
+
+💡 **Principais benefícios:**
+- Execução rápida de comandos e scripts;  
+- Integração com pipelines de CI/CD;  
+- Maior controle e automação no gerenciamento da infraestrutura.
+
+---
+
+### 🔹 **AWS CloudFormation – Automação de Infraestrutura como Código**
+Ferramenta que permite **provisionar e gerenciar recursos AWS por meio de templates YAML ou JSON**.  
+Com o CloudFormation, é possível definir toda a infraestrutura como código (*Infrastructure as Code – IaC*), garantindo **reprodutibilidade, versionamento e automação**.
+
+💡 **Exemplos de uso:**
+- Criação automática de instâncias EC2, bancos de dados e funções Lambda;  
+- Controle de dependências entre recursos;  
+- Atualização de ambientes sem intervenção manual.
+
+---
+
+### 🔹 **AWS CodeDeploy – Implantação Automatizada de Aplicações**
+Serviço que permite **automatizar o processo de implantação (deployment)** de aplicações em diversos ambientes, como:
+- Instâncias EC2  
+- Servidores locais (on-premises)  
+- Containers e Lambda  
+
+💡 **Principais vantagens:**
+- Redução de erros humanos em implantações;  
+- Suporte a *rollbacks* automáticos em caso de falhas;  
+- Integração com **CodePipeline** e outras ferramentas DevOps da AWS.
+
+---
+
+## 📦 Entregável
+O entregável deste módulo consiste em um **repositório Git organizado**, contendo:
+
+- 🗂️ **Exemplos práticos** de uso da AWS CLI e SDKs;  
+- 📝 **Anotações** e **insights** obtidos durante a prática;  
+- ⚙️ **Templates CloudFormation** criados para automatizar recursos;  
+- 🚀 **Scripts e arquivos de configuração** usados para implantações com o CodeDeploy.  
+
+---
+
+## 🚀 Tecnologias e Serviços
+- **AWS SDKs (boto3, AWS SDK for JavaScript, etc.)**  
+- **AWS CLI**  
+- **AWS CloudFormation**  
+- **AWS CodeDeploy**  
+
+---
+
+ 
+Repositório criado como parte do **Módulo 10 – Desenvolvimento e Ferramentas na AWS**, com foco em automação, infraestrutura como código e implantação contínua de aplicações.
